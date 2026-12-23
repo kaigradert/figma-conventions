@@ -2,7 +2,7 @@
 
 Naming, layout, component, token, icon, and file-setup rules for Figma work, shared by designers and AI tools.
 
-The rules are in [figma-conventions.md](figma-conventions.md) (currently v1.14). Raw version: https://raw.githubusercontent.com/kaigradert/figma-conventions/main/figma-conventions.md
+The rules are in [figma-conventions.md](figma-conventions.md) (currently v1.15). Raw version: https://raw.githubusercontent.com/kaigradert/figma-conventions/main/figma-conventions.md
 
 To propose a change, open a pull request and add a line to the changelog at the bottom of `figma-conventions.md`.
 
@@ -34,4 +34,4 @@ Give the agent the raw rules URL: https://raw.githubusercontent.com/kaigradert/f
 
 ### 3. The rules
 
-Read [figma-conventions.md](figma-conventions.md) (v1.14), and run its pre-handoff checklist before handing off any file.
+Read [figma-conventions.md](figma-conventions.md) (v1.15), and run its pre-handoff checklist before handing off any file.
